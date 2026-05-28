@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Integration - Cognifyz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Cognifyz API Project</p>
+        <h1>Server-Client CRUD with REST API</h1>
+        <p>Build, update, and remove notes through your own Express API, then display real-time data in the browser.</p>
+      </div>
+    </header>
+
+    <section class="main-layout">
+      <div class="form-card">
+        <h2>New Note</h2>
+        <form id="noteForm">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" placeholder="Note title" required />
+
+          <label for="body">Body</label>
+          <textarea id="body" name="body" rows="5" placeholder="Write something helpful..." required></textarea>
+
+          <div class="actions">
+            <button type="submit" class="btn-primary">Save Note</button>
+            <button type="button" id="cancelEdit" class="btn-secondary hidden">Cancel edit</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="notes-panel">
+        <div class="panel-header">
+          <h2>Saved Notes</h2>
+          <p id="noteCount">Loading notes...</p>
+        </div>
+        <div id="notesList" class="notes-list"></div>
+        <div id="emptyState" class="empty-state">No notes yet. Add your first note!</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
